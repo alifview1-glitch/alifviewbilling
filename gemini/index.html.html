@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alif View - Ultimate ISP Console</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="neon-blur-circle pulse-blue"></div>
+    <div class="neon-blur-circle pulse-purple"></div>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <h2>ALIF VIEW</h2>
+                <span>ISP Management v2.0</span>
+            </div>
+            <nav class="menu">
+                <a href="#" class="active">📊 Dashboard</a>
+                <a href="#">👥 Customers (HOME/SOHO)</a>
+                <a href="#">🌐 OLT & Topology Map</a>
+                <a href="#">🎫 Ticket Management</a>
+                <a href="#">🧮 Accounts & Day-Book</a>
+                <a href="#">💬 BDIX Live Support (Free)</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="dashboard-counters">
+                <div class="counter-card glass">
+                    <h3>TOTAL USERS</h3>
+                    <p class="neon-text-blue">1,248</p>
+                </div>
+                <div class="counter-card glass">
+                    <h3>ACTIVE LINES</h3>
+                    <p class="neon-text-green">1,210</p>
+                </div>
+                <div class="counter-card glass">
+                    <h3>SUSPENDED (DUE)</h3>
+                    <p class="neon-text-red">38</p>
+                </div>
+                <div class="counter-card glass">
+                    <h3>COLLECTION (MONTH)</h3>
+                    <p class="neon-text-purple">6,42,000 ৳</p>
+                </div>
+            </header>
+
+            <section class="dashboard-grid">
+                
+                <div class="panel-card glass">
+                    <div class="panel-header">
+                        <h3>👤 NEW SUBSCRIBER REGISTRATION</h3>
+                    </div>
+                    <form class="neon-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Login ID / Username</label>
+                                <input type="text" placeholder="e.g. akash_mirpur" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Mobile (Primary)</label>
+                                <input type="text" placeholder="017xxxxxxxx" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Select Zone</label>
+                                <select>
+                                    <option>Mirpur 12</option>
+                                    <option>Eastern Housing</option>
+                                    <option>Pallabi</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Package Assignment</label>
+                                <select>
+                                    <option>Home Starter - 20 Mbps (500 BDT)</option>
+                                    <option>SOHO Premium - 50 Mbps (1200 BDT)</option>
+                                    <option>Corporate Dedicated - 100 Mbps</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>OLT Name / PON Port</label>
+                                <input type="text" placeholder="Core-OLT-01 / PON 3">
+                            </div>
+                            <div class="form-group">
+                                <label>Splitter / Box No</label>
+                                <input type="text" placeholder="Splitter 2 - Box 14">
+                            </div>
+                            <div class="form-group">
+                                <label>IP Method & MAC</label>
+                                <input type="text" placeholder="PPPoE / AA:BB:CC:DD:EE:FF">
+                            </div>
+                            <div class="form-group">
+                                <label>Billing Date Cycle</label>
+                                <input type="number" value="1" min="1" max="31">
+                            </div>
+                        </div>
+                        <button type="submit" class="btn neon-btn-blue">PROVISION CUSTOMER</button>
+                    </form>
+                </div>
+
+                <div class="right-column-grid">
+                    
+                    <div class="panel-card glass mb-20">
+                        <div class="panel-header">
+                            <h3>🌐 GPON TOPOLOGY & FAULT DIAGNOSTIC</h3>
+                        </div>
+                        <div class="topology-sim">
+                            <div class="node online">OLT-CORE [ONLINE]</div>
+                            <div class="fiber-line green-glow"></div>
+                            <div class="node online">Splitter 02 [Loss: -19dBm]</div>
+                            <div class="fiber-line red-glow pulse-line"></div>
+                            <div class="node offline">ONU-AV-089 [DOWN]</div>
+                            <div class="fault-alert">
+                                ⚠️ <strong>CRITICAL FAULT:</strong> Fiber cut detected exactly <strong>1,432 Meters</strong> from Core OLT!
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="panel-card glass">
+                        <div class="panel-header">
+                            <h3>💬 BDIX LOCAL FREE INTERCOM (ZERO BANDWIDTH)</h3>
+                        </div>
+                        <div class="webrtc-box">
+                            <div class="video-grid">
+                                <div class="video-feed glass">
+                                    <span class="badge">STAFF (YOU)</span>
+                                    <div class="avatar-placeholder">💻</div>
+                                </div>
+                                <div class="video-feed glass live-stream">
+                                    <span class="badge red">CUSTOMER (LIVE)</span>
+                                    <div class="avatar-placeholder">👤</div>
+                                </div>
+                            </div>
+                            <div class="chat-controls">
+                                <button class="btn neon-btn-green">📞 START AUDIO/VIDEO CALL</button>
+                                <button class="btn neon-btn-red">❌ DISCONNECT</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
